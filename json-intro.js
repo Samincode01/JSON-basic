@@ -1,11 +1,15 @@
-const person= 
+const person = 
 {
     name: "David",
     age: 19,
-    isEmployee: True,
+    isEmployee: true,
     salary: 50000,
-    Role: "Developer"
-    friends: ["Trevor", "Franklin", "Jones"],
+    role: "Developer",
+    friends: ["Trevor", "Franklin", "Jones"]
 }
 
 console.log(person)
+
+const personJSON = JSON.stringify(person)
+
+console.log(personJSON)
