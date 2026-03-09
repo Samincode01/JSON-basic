@@ -8,8 +8,12 @@ const person =
     friends: ["Trevor", "Franklin", "Jones"]
 }
 
-console.log(person)
+console.log(person, typeof person)
 
 const personJSON = JSON.stringify(person)
 
-console.log(personJSON)
+console.log(personJSON, typeof personJSON)
+
+const parseJSON = JSON.parse(personJSON)
+
+console.log(parseJSON, typeof parseJSON)
